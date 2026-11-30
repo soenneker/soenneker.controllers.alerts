@@ -46,7 +46,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Controllers.Base" Version="11.0.91" />
+        <PackageReference Include="Soenneker.Controllers.Base" Version="11.0.92" />
         <PackageReference Include="Soenneker.Coordinators.Alerts" Version="11.0.1114" />
     </ItemGroup>
 </Project>
